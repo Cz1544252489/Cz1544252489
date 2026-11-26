@@ -20,6 +20,7 @@
 ## AI Agent
 
 - After two months of Claude Code Pro, I upgraded to the Max 5× plan. My account was banned after using the Max 5× plan for 50 days.
+- Gemini 4 Neon!
 
 ## Tools I use
 
