@@ -24,7 +24,7 @@
 
 ## Tools I use
 
-- 📝 Work and study with [Trilium Notes](https://github.com/TriliumNext/Trilium), a note-taking app.
+- 📝 Work and study with [Trilium Notes](https://github.com/TriliumNext/Trilium), a note-taking app (Version 0.108.0 for now).
 - 🎹 Music streaming with [Navidrome](https://github.com/navidrome/navidrome), a music server.
 - 📖 Reading with [Kavita](https://github.com/Kareadita/Kavita), a digital library server.
 - ✍️ Article and code editing with [Vim](https://github.com/vim/vim), [Neovim](https://github.com/neovim/neovim) and [Zed](https://github.com/zed-industries/zed).
