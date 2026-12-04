@@ -30,6 +30,7 @@
 - ✍️ Article and code editing with [Vim](https://github.com/vim/vim), [Neovim](https://github.com/neovim/neovim) and [Zed](https://github.com/zed-industries/zed).
 - 🙂 TeX/PDF typesetting with [Tectonic](https://github.com/tectonic-typesetting/tectonic), a modern TeX engine.
 - 🔐 Password management with [Vaultwarden](https://github.com/dani-garcia/vaultwarden), a Bitwarden-compatible server.
+- 💱 [CC Switch](https://github.com/farion1231/cc-switch)(v4.0.43).
 - 📫 Reach me with e-mail a@shuedu.lol.
 
 
